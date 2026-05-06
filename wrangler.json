@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "custeeo-wildcard-router",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "7f85bede-69d2-414d-a99c-15150aaee8d9",
+			"database_name": "custeeo-template-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
