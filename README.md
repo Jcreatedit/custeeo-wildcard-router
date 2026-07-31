@@ -1,59 +1,44 @@
-# Worker + D1 Database
+# Custeeo — Open Source Booking & Payments Platform
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/d1-template)
+> The open-source booking, live queue, retail, and payments platform built for modern service professionals (Barbers, Beauticians, Estheticians, Nail Techs, and Masseuses).
 
-![Worker + D1 Template Preview](https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/cb7cb0a9-6102-4822-633c-b76b7bb25900/public)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-10B981.svg)](LICENSE)
+[![Stack](https://img.shields.io/badge/Stack-React_18_%7C_Firebase_%7C_Tailwind-000000.svg)](https://react.dev)
+[![Deploy with Vercel](https://img.shields.io/badge/Deploy-Vercel-000000.svg)](https://vercel.com)
 
-<!-- dash-content-start -->
+---
 
-D1 is Cloudflare's native serverless SQL database ([docs](https://developers.cloudflare.com/d1/)). This project demonstrates using a Worker with a D1 binding to execute a SQL statement. A simple frontend displays the result of this query:
+## 🚀 Overview
 
-```SQL
-SELECT * FROM comments LIMIT 3;
-```
+**Custeeo** gives service providers full ownership of their software infrastructure, customer data, and brand identity. Run it as a self-hosted platform on your own infrastructure or operate it as a multi-tenant cloud service.
 
-The D1 database is initialized with a `comments` table and this data:
+### Key Capabilities
 
-```SQL
-INSERT INTO comments (author, content)
-VALUES
-    ('Kristian', 'Congrats!'),
-    ('Serena', 'Great job!'),
-    ('Max', 'Keep up the good work!')
-;
-```
+- 📅 **Instant Online Booking & Live Queue**: Real-time appointment scheduling and walk-in queue management.
+- 🎨 **Multi-Tenant & Custom Branding**: Independent shop profiles with customizable themes and custom domain support.
+- 💳 **Stripe Payments & In-App POS**: Integrated Stripe Connect for online service deposits, retail checkout, and booth rent.
+- 🛍️ **Retail Storefront & Inventory**: Built-in product management and retail sales.
+- 🎁 **Client Loyalty & Rewards**: Automated customer loyalty points and repeat booking rewards.
+- 📱 **Progressive Web App (PWA)**: Works seamlessly across desktop, tablet, and mobile devices.
 
-> [!IMPORTANT]
-> When using C3 to create this project, select "no" when it asks if you want to deploy. You need to follow this project's [setup steps](https://github.com/cloudflare/templates/tree/main/d1-template#setup-steps) before deploying.
+---
 
-<!-- dash-content-end -->
+## 🛠️ Tech Stack
 
-## Getting Started
+- **Frontend**: React 18, Vite, Tailwind CSS, Lucide Icons
+- **Backend & Database**: Firebase Auth, Cloud Firestore, Cloud Functions
+- **Payments**: Stripe Connect API & Webhooks
+- **Deployment**: Vercel / Firebase Hosting / Docker
 
-Outside of this repo, you can start a new project with this template using [C3](https://developers.cloudflare.com/pages/get-started/c3/) (the `create-cloudflare` CLI):
+---
 
-```
-npm create cloudflare@latest -- --template=cloudflare/templates/d1-template
-```
+## ⚡ Quick Start
 
-A live public deployment of this template is available at [https://d1-template.templates.workers.dev](https://d1-template.templates.workers.dev)
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- `npm` or `pnpm`
 
-## Setup Steps
-
-1. Install the project dependencies with a package manager of your choice:
-   ```bash
-   npm install
-   ```
-2. Create a [D1 database](https://developers.cloudflare.com/d1/get-started/) with the name "d1-template-database":
-   ```bash
-   npx wrangler d1 create d1-template-database
-   ```
-   ...and update the `database_id` field in `wrangler.json` with the new database ID.
-3. Run the following db migration to initialize the database (notice the `migrations` directory in this project):
-   ```bash
-   npx wrangler d1 migrations apply --remote d1-template-database
-   ```
-4. Deploy the project!
-   ```bash
-   npx wrangler deploy
-   ```
+### 1. Clone the repository
+```bash
+git clone https://github.com/Jcreatedit/Custeeo-Bookings.git
+cd Custeeo-Bookings
